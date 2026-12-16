@@ -1,0 +1,107 @@
+/* ==========================================================================
+   CipherCore Design System & Theme Variables
+   Exact User Palette:
+   #0B0716, #1E1136, #6A1B9A, #8A2BE2, #E040FB,
+   #3A5BFF, #00E5FF, #F5B841, #FFFFFF, #B8B0D0
+   ========================================================================== */
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Core Backgrounds */
+  --bg-primary: #0B0716;
+  --bg-secondary: #1E1136;
+  --bg-elevated: #140B29;
+  --bg-input: #110922;
+  --bg-code: #0E071D;
+  --bg-hover: #291849;
+
+  /* Brand & Accents */
+  --purple-primary: #6A1B9A;
+  --purple-bright: #8A2BE2;
+  --accent-pink: #E040FB;
+  --accent-blue: #3A5BFF;
+  --accent-cyan: #00E5FF;
+  --accent-gold: #F5B841;
+
+  /* Text Hierarchy */
+  --text-primary: #FFFFFF;
+  --text-secondary: #B8B0D0;
+  --text-muted: #8E84AD;
+  --text-on-accent: #FFFFFF;
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(184, 176, 208, 0.16);
+  --border-strong: rgba(138, 43, 226, 0.45);
+  --border-focus: #00E5FF;
+
+  /* Subtle Gradients */
+  --gradient-primary: linear-gradient(135deg, #6A1B9A 0%, #3A5BFF 100%);
+  --gradient-accent: linear-gradient(135deg, #8A2BE2 0%, #E040FB 100%);
+  --gradient-surface: linear-gradient(180deg, rgba(30, 17, 54, 0.95) 0%, rgba(20, 11, 41, 0.98) 100%);
+  --hero-backdrop: radial-gradient(circle at 15% 20%, rgba(138, 43, 226, 0.22), transparent 55%),
+    radial-gradient(circle at 85% 15%, rgba(58, 91, 255, 0.16), transparent 50%);
+
+  /* Semantic States */
+  --status-success: #00E5FF;
+  --status-success-bg: rgba(0, 229, 255, 0.1);
+  --status-warning: #F5B841;
+  --status-warning-bg: rgba(245, 184, 65, 0.12);
+  --status-error: #FF5C8D;
+  --status-error-bg: rgba(255, 92, 141, 0.12);
+
+  /* Shadows */
+  --shadow-card: 0 10px 30px rgba(4, 2, 10, 0.45);
+  --shadow-button: 0 4px 16px rgba(106, 27, 154, 0.35);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Carefully Balanced Cool Cyber-Lavender Light Palette */
+  --bg-primary: #F2EFFA;
+  --bg-secondary: #FFFFFF;
+  --bg-elevated: #E8E1F6;
+  --bg-input: #FAF8FF;
+  --bg-code: #ECE6F8;
+  --bg-hover: #E0D6F5;
+
+  /* Brand & Accents (Contrast-tuned for Light Surfaces) */
+  --purple-primary: #6A1B9A;
+  --purple-bright: #7E22CE;
+  --accent-pink: #B81DD6;
+  --accent-blue: #2B46E5;
+  --accent-cyan: #007E99;
+  --accent-gold: #A96B00;
+
+  /* Text Hierarchy */
+  --text-primary: #170E2E;
+  --text-secondary: #483D66;
+  --text-muted: #685D88;
+  --text-on-accent: #FFFFFF;
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(106, 27, 154, 0.15);
+  --border-strong: rgba(106, 27, 154, 0.38);
+  --border-focus: #3A5BFF;
+
+  /* Subtle Gradients */
+  --gradient-primary: linear-gradient(135deg, #6A1B9A 0%, #3A5BFF 100%);
+  --gradient-accent: linear-gradient(135deg, #8A2BE2 0%, #C82CE8 100%);
+  --gradient-surface: linear-gradient(180deg, #FFFFFF 0%, #F7F4FC 100%);
+  --hero-backdrop: radial-gradient(circle at 15% 20%, rgba(138, 43, 226, 0.11), transparent 55%),
+    radial-gradient(circle at 85% 15%, rgba(58, 91, 255, 0.1), transparent 50%);
+
+  /* Semantic States */
+  --status-success: #007E99;
+  --status-success-bg: rgba(0, 126, 153, 0.1);
+  --status-warning: #9B6200;
+  --status-warning-bg: rgba(245, 184, 65, 0.18);
+  --status-error: #C81E51;
+  --status-error-bg: rgba(200, 30, 81, 0.1);
+
+  /* Shadows */
+  --shadow-card: 0 8px 24px rgba(30, 17, 54, 0.08);
+  --shadow-button: 0 4px 14px rgba(106, 27, 154, 0.22);
+}
